@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixso HTML</title>
+  <link rel="stylesheet" href="css/font.css">
+  <script src="js/animation.js"></script>
+  <style>
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0; 
+  text-align: center;
+}
+
+ol,ul,menu {
+  padding-inline-start: 0;
+  list-style: none;
+}
+
+ol li::marker, ul li::before {
+  letter-spacing: 0;
+}
+
+html {
+  width: 100%;
+  height: 100%;
+}
+
+body { 
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background-color: white;
+}
+    
+span {
+  word-break: break-word;
+}
+
+.scroll-container-0_1 {
+  height: 100%;
+  width: 100%;
+  overflow: auto;
+}
+
+.Pixso-canvas-0_1 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+
+.Pixso-frame-2_1 {
+  width: 430px;
+  height: 932px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+  background-color: rgba(4, 72, 108, 0.5600000023841858);
+}
+
+.Pixso-frame-2_8 {
+  width: 458px;
+  height: 208px;
+  overflow: hidden;
+  position: absolute;
+  left: -50px;
+  top: 32px;
+  opacity: 0.7400000095367432;
+}
+
+.Pixso-paragraph-2_10 {
+  font-size: 27px;
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.9799999594688416);
+  width: 189px;
+  height: 26px;
+  position: absolute;
+  left: 67px;
+  top: 1px;
+}
+
+.Pixso-paragraph-2_11 {
+  font-size: 10px;
+  font-family: "Kalam-Regular";
+  font-weight: 400;
+  line-height: 13px;
+  color: rgba(255, 255, 255, 0.9799999594688416);
+  width: 168px;
+  height: 89px;
+  position: absolute;
+  left: 69px;
+  top: 41px;
+}
+
+.Pixso-paragraph-2_13 {
+  font-size: 15px;
+  font-family: "Kalam-Regular";
+  font-weight: 400;
+  line-height: 14px;
+  color: rgba(255, 255, 255, 0.9799999594688416);
+  width: 189px;
+  height: 35px;
+  position: absolute;
+  left: 235px;
+  top: 226px;
+  opacity: 0.75;
+}
+
+.Pixso-rectangle-2_9 {
+  width: 410px;
+  height: 174px;
+  position: absolute;
+  left: 9px;
+  top: 20px;
+  border-radius: 5px 5px 5px 5px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url(./image/c44544935c7c731f0f0290063a72a9650dbfc6b9.png);
+  opacity: 0.11999999731779099;
+}
+
+.Pixso-rectangle-2_15 {
+  width: 201px;
+  height: 166px;
+  position: absolute;
+  left: 12px;
+  top: 210px;
+  border-radius: 4px 4px 4px 4px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url(./image/48c6f217e462ee51268348fae6dcd02c26d3ba65.png);
+  opacity: 0.7900000214576721;
+}
+
+.Pixso-vector-2_16 {
+  width: 189px;
+  height: 166px;
+  background-image: url(./image/Rectangle_2_16.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 232px;
+  top: 211px;
+}
+
+.Pixso-rectangle-2_17 {
+  width: 201px;
+  height: 166px;
+  position: absolute;
+  left: 10px;
+  top: 409px;
+  border-radius: 5px 5px 5px 5px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url(./image/c14539646928584068d19181ee961ba27aed4112.png);
+  mix-blend-mode: lighten;
+  opacity: 0.23000000417232513;
+}
+
+.Pixso-paragraph-2_19 {
+  font-size: 15px;
+  font-family: "Kalam-Regular";
+  font-weight: 400;
+  letter-spacing: 1px;
+  line-height: 14px;
+  color: rgba(255, 255, 255, 0.9799999594688416);
+  width: 179px;
+  height: 142px;
+  position: absolute;
+  left: 17px;
+  top: 425px;
+  opacity: 0.6700000166893005;
+}
+
+.Pixso-rectangle-2_20 {
+  width: 189px;
+  height: 167px;
+  position: absolute;
+  left: 230px;
+  top: 408px;
+  border-radius: 5px 5px 5px 5px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url(./image/4e1ef391b78b6ef5ea0b70534875e96a87153f16.png);
+  opacity: 0.8199999928474426;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+}
+
+  </style>
+</head>
+<body >
+<div class="scroll-container-0_1">
+  <div id="0_1" class="Pixso-canvas-0_1">
+    <div id="2_1" class="Pixso-frame-2_1">
+      <div id="2_8" class="Pixso-frame-2_8">
+        <p id="2_10" class="Pixso-paragraph-2_10">kendrik lamar</p>
+        <p id="2_11" class="Pixso-paragraph-2_11">Kendrick Lamar Duckworth is one of the most influential and respected artists in modern hip-hop. Born on June 17, 1987, in Compton, California, he is known for his deep lyrics, storytelling, and powerful social commentary.</p>
+      </div>
+      <p id="2_13" class="Pixso-paragraph-2_13">"Pulitzer Prize (2018) – DAMN.; Grammy for Best Rap Album (2018) – DAMN.; Grammy for Best Rap Performance (2018) – HUMBLE.; BET Hip Hop Award (2014) – Lyricist of the Year; NAACP Image Award (2018) – Outstanding Album – DAMN."</p>
+      <div id="2_9" class="Pixso-rectangle-2_9"></div>
+      <div id="2_15" class="Pixso-rectangle-2_15"></div>
+      <div id="2_16" class="Pixso-vector-2_16"></div>
+      <div id="2_17" class="Pixso-rectangle-2_17"></div>
+      <p id="2_19" class="Pixso-paragraph-2_19">“Kendrick is trying to show that Drake does not truly belong to real hip-hop culture. This is not just a personal attack — it is a cultural battle."</p>
+      <div id="2_20" class="Pixso-rectangle-2_20"></div>
+    </div>
+  </div>
+</div>
+
+<div>
+  <a href="">kendrik lamar</a>
+</div>
+<script>
+ <video controls   style="width: 400px;  " height="200px" src="AQNScLicAb2nyTP4_RqjHhQiBCPcupA_Tk2xRAnI5NaVjCh92u0oRM9toZujAb3.mp4"></Video>
+</div>
+</script>
+
+</body>
+</html>
